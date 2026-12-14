@@ -16,7 +16,7 @@ python3 main.py
 ```
 
 The excuse is deterministic: five flights of groceries for
-Mrs. Alvarez, payment in homemade soup, and a refusal that would
+Mrs. Alvarez, payment in soup, and a refusal that would
 have felt illegal.
 
 MIT licensed. An original entry for the make.fun late-excuse bounty.

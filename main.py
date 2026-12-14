@@ -8,7 +8,7 @@ import os
 
 ENTRY = (
     "Sorry I'm late — I carried Mrs. Alvarez's groceries up five flights, "
-    "she paid me in homemade soup, and refusing soup felt illegal."
+    "she paid me in soup, and refusing soup felt illegal."
 )
 
 
